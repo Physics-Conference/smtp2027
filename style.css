@@ -65,27 +65,25 @@
 }
 @media print { .workshop-days { display: none; } }
 
-@media screen {
-  .back-to-top.is-floating {
-    position: fixed;
-    right: max(1rem, env(safe-area-inset-right));
-    bottom: max(1rem, env(safe-area-inset-bottom));
-    z-index: 5;
-    display: grid;
-    place-items: center;
-    width: 46px;
-    height: 46px;
-    border: 2px solid white;
-    border-radius: 50%;
-    background: var(--night);
-    color: white;
-    box-shadow: 0 2px 8px #071f3540;
-    text-decoration: none;
-  }
-  .back-to-top.is-floating span { display: none; }
-  .back-to-top.is-floating::before {
-    content: '↑';
-    font: 24px/1 Arial, sans-serif;
-  }
-  .back-to-top.is-floating:hover { background: var(--cobalt); }
+.back-to-top {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  min-height: 46px;
+  padding: .4rem .85rem;
+  border: 2px solid white;
+  border-radius: 2rem;
+  background: var(--night);
+  color: white;
+  box-shadow: 0 2px 8px #071f3550;
+  font-weight: 600;
+  text-decoration: none;
 }
+.back-to-top span { font: 22px/1 Arial, sans-serif; }
+.back-to-top:hover { background: var(--cobalt); }
+@media print { .back-to-top { display: none; } }
